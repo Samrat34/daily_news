@@ -75,3 +75,15 @@ footer{background:#0b2a4a}
 .page a{color:#1d4ed8}
 .page .btn{display:inline-block;background:#008c95;color:#fff;padding:10px 24px;border-radius:30px;text-decoration:none}
 footer a{color:#fff;margin:0 10px}
+
+/* Contact and privacy design */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.page a.card{padding:20px;border-radius:12px;color:#fff;text-decoration:none;background:linear-gradient(120deg,#008c95,#12a150);overflow-wrap:anywhere}
+.page a.card+a.card{background:linear-gradient(120deg,#1d4ed8,#008c95)}
+.card b{display:block;font-size:1.3rem}
+form label{display:block;font-weight:600;margin-bottom:14px}
+form input,form select,form textarea{display:block;width:100%;font:inherit;padding:11px;border:2px solid #c7d6ee;border-radius:8px}
+.btn{border:0;font:inherit;cursor:pointer;margin:0 8px 8px 0;background:#008c95;color:#fff;padding:10px 24px;border-radius:30px}
+.btn.alt{background:#1d4ed8}
+.rule{background:#f3f8ff;border-left:6px solid #008c95;border-radius:8px;padding:4px 20px;margin:16px 0}
+.rule h2{margin:12px 0 0;font-size:1.15rem}
